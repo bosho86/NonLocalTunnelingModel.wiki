@@ -5,6 +5,7 @@ The model is defined as follows:
 ![](https://github.com/bosho86/NonLocalTunnelingModel/blob/master/formula.png)
 
 The simulation setup is in S-Device and uses the models of ballistic mobility developed by Prof. Andreas Schenk and me.
+
 References:
 https://www.sciencedirect.com/science/article/pii/S0038110118306439
 
